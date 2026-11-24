@@ -62,6 +62,7 @@ public class ConfigLoader {
         return value;
     }
 
+    //IPv4 = internet protocol version 4
     private static String requiredIpv4(Map<String, String> values, String key) {
         String value = required(values, key);
         if (!UpstreamClient.isValidIpv4(value)) {

@@ -1,7 +1,7 @@
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 
-//Team member 2: safely parse a DNS A response (including compressed names).
+//B6
 public final class DnsResponseDecoder {
     private DnsResponseDecoder() {}
     static DnsResponse decodeResponse(String domain, byte[] data, int len, int expectedId) {
@@ -67,7 +67,6 @@ public final class DnsResponseDecoder {
                 | (data[pos + 3] & 255L);
     }
 
-    //Reads an RFC 1035 name and handles compression pointers safely
     private static NamePosition parseName(byte[] data, int length, int offset) throws IOException {
         int at = offset;
         int next = -1;
